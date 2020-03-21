@@ -1,2 +1,1 @@
-* [Home](home)
-* [Second](second)
+Stuff goes here...
