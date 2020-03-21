@@ -1,2 +1,2 @@
-[Home](home)
-[Second](second)
+* [Home](home)
+* [Second](second)
